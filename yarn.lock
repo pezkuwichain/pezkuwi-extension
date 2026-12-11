@@ -1592,77 +1592,77 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pezkuwi/api-augment@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/api-augment@npm:16.5.37"
+"@pezkuwi/api-augment@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/api-augment@npm:16.5.41"
   dependencies:
-    "@pezkuwi/api-base": "npm:16.5.37"
-    "@pezkuwi/rpc-augment": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-augment": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
+    "@pezkuwi/api-base": "npm:16.5.41"
+    "@pezkuwi/rpc-augment": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-augment": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/313ca8c450fca1eb5257d1a5883a118f6ad09c54747d705fb8b903016faadc64801a8baab4cce5f2f2fb7bfd6942d9c330519d7a5a5674c325bf936b64d9ebee
+  checksum: 10/23773bb5affe0604017d4c0169f8658cc74e2d7b0aaa7601d752e3ac844b4ca3c4c4c18d088d01fc67051445ebb48b0a4e01bfa250bc1f3a9a23f32462ba99b8
   languageName: node
   linkType: hard
 
-"@pezkuwi/api-base@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/api-base@npm:16.5.37"
+"@pezkuwi/api-base@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/api-base@npm:16.5.41"
   dependencies:
-    "@pezkuwi/rpc-core": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
+    "@pezkuwi/rpc-core": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     rxjs: "npm:^7.8.1"
     tslib: "npm:^2.8.1"
-  checksum: 10/bf7e5ac4f39a37986bfd54e400a77250eca775e15d03a9071331670dbc7e527e52ca0e60d19b21d0a91937235a65d7460cd87eea915f2db0147dd53aa1fae280
+  checksum: 10/941c7fd4a1b3c48ec631d53bd3049b0a5060fcde3ba14e94f0ace8ffb15a8df49da96ae31c2f5669f8bff654f20ac29653fd5f1840aeba6c70cf9898477df4be
   languageName: node
   linkType: hard
 
-"@pezkuwi/api-derive@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/api-derive@npm:16.5.37"
+"@pezkuwi/api-derive@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/api-derive@npm:16.5.41"
   dependencies:
-    "@pezkuwi/api": "npm:16.5.37"
-    "@pezkuwi/api-augment": "npm:16.5.37"
-    "@pezkuwi/api-base": "npm:16.5.37"
-    "@pezkuwi/rpc-core": "npm:16.5.37"
-    "@pezkuwi/rpc-provider": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
-    "@pezkuwi/types-support": "npm:16.5.37"
+    "@pezkuwi/api": "npm:16.5.41"
+    "@pezkuwi/api-augment": "npm:16.5.41"
+    "@pezkuwi/api-base": "npm:16.5.41"
+    "@pezkuwi/rpc-core": "npm:16.5.41"
+    "@pezkuwi/rpc-provider": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
+    "@pezkuwi/types-support": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     "@pezkuwi/util-crypto": "npm:14.0.26"
     rxjs: "npm:^7.8.1"
     tslib: "npm:^2.8.1"
-  checksum: 10/a60aa85cace1f748b31b128d700335b205a9aa423eb01c4f6445c413f025518b03672f51997cdd454526366c2ed7ebbe356f418946f96ea04812903aa404af4b
+  checksum: 10/5e7254b9ea90db8d1dcb37fcb0f50a91bfe44a8d72653c5d8302a5bed6e652b30f4e8da4791d8bd5333b9b7b51266fe374adf0eff7d0c652c3a928fb698910c6
   languageName: node
   linkType: hard
 
-"@pezkuwi/api@npm:16.5.37, @pezkuwi/api@npm:^16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/api@npm:16.5.37"
+"@pezkuwi/api@npm:16.5.41, @pezkuwi/api@npm:^16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/api@npm:16.5.41"
   dependencies:
-    "@pezkuwi/api-augment": "npm:16.5.37"
-    "@pezkuwi/api-base": "npm:16.5.37"
-    "@pezkuwi/api-derive": "npm:16.5.37"
+    "@pezkuwi/api-augment": "npm:16.5.41"
+    "@pezkuwi/api-base": "npm:16.5.41"
+    "@pezkuwi/api-derive": "npm:16.5.41"
     "@pezkuwi/keyring": "npm:14.0.26"
-    "@pezkuwi/rpc-augment": "npm:16.5.37"
-    "@pezkuwi/rpc-core": "npm:16.5.37"
-    "@pezkuwi/rpc-provider": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-augment": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
-    "@pezkuwi/types-create": "npm:16.5.37"
-    "@pezkuwi/types-known": "npm:16.5.37"
-    "@pezkuwi/types-support": "npm:16.5.37"
+    "@pezkuwi/rpc-augment": "npm:16.5.41"
+    "@pezkuwi/rpc-core": "npm:16.5.41"
+    "@pezkuwi/rpc-provider": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-augment": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
+    "@pezkuwi/types-create": "npm:16.5.41"
+    "@pezkuwi/types-known": "npm:16.5.41"
+    "@pezkuwi/types-support": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     "@pezkuwi/util-crypto": "npm:14.0.26"
     eventemitter3: "npm:^5.0.1"
     rxjs: "npm:^7.8.1"
     tslib: "npm:^2.8.1"
-  checksum: 10/3e5edd6f117fb6981e31711307438511bf15ccbc7f113ad59a21a4e821b766ec99169de5d9c6b3f41225e494d4e7507c2d60dd142c80442ac66798171b68ca1b
+  checksum: 10/56a715e9582cb39f38aa32e53ebd2551ef7e654536bff138eb9bc6249dde2904870e9d63d668386a64505f2410073dbb3321a57c6cb9780d99659226cbd67b60
   languageName: node
   linkType: hard
 
@@ -1767,7 +1767,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pezkuwi/extension-base@workspace:packages/extension-base"
   dependencies:
-    "@pezkuwi/api": "npm:^16.5.37"
+    "@pezkuwi/api": "npm:^16.5.41"
     "@pezkuwi/dev-test": "npm:^0.86.3"
     "@pezkuwi/extension-chains": "npm:0.62.28"
     "@pezkuwi/extension-dapp": "npm:0.62.28"
@@ -1776,8 +1776,8 @@ __metadata:
     "@pezkuwi/keyring": "npm:^14.0.26"
     "@pezkuwi/networks": "npm:^14.0.26"
     "@pezkuwi/phishing": "npm:^0.25.28"
-    "@pezkuwi/rpc-provider": "npm:^16.5.37"
-    "@pezkuwi/types": "npm:^16.5.37"
+    "@pezkuwi/rpc-provider": "npm:^16.5.41"
+    "@pezkuwi/types": "npm:^16.5.41"
     "@pezkuwi/ui-keyring": "npm:^3.17.1"
     "@pezkuwi/ui-settings": "npm:^3.17.1"
     "@pezkuwi/util": "npm:^14.0.26"
@@ -1809,7 +1809,7 @@ __metadata:
   dependencies:
     "@metamask/detect-provider": "npm:^2.0.0"
     "@pezkuwi/extension-inject": "npm:0.62.28"
-    "@pezkuwi/types": "npm:^16.5.37"
+    "@pezkuwi/types": "npm:^16.5.41"
     "@pezkuwi/util": "npm:^14.0.26"
     "@pezkuwi/util-crypto": "npm:^14.0.26"
     tslib: "npm:^2.8.1"
@@ -1839,10 +1839,10 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pezkuwi/extension-inject@workspace:packages/extension-inject"
   dependencies:
-    "@pezkuwi/api": "npm:^16.5.37"
+    "@pezkuwi/api": "npm:^16.5.41"
     "@pezkuwi/dev-test": "npm:^0.86.3"
-    "@pezkuwi/rpc-provider": "npm:^16.5.37"
-    "@pezkuwi/types": "npm:^16.5.37"
+    "@pezkuwi/rpc-provider": "npm:^16.5.41"
+    "@pezkuwi/types": "npm:^16.5.41"
     "@pezkuwi/util": "npm:^14.0.26"
     "@pezkuwi/util-crypto": "npm:^14.0.26"
     "@pezkuwi/x-global": "npm:^14.0.26"
@@ -1874,7 +1874,7 @@ __metadata:
     "@fortawesome/free-solid-svg-icons": "npm:^6.7.2"
     "@fortawesome/react-fontawesome": "npm:^0.2.0"
     "@paraspell/xcm-analyser": "npm:^3.4.0"
-    "@pezkuwi/api": "npm:^16.5.37"
+    "@pezkuwi/api": "npm:^16.5.41"
     "@pezkuwi/dev-test": "npm:^0.86.3"
     "@pezkuwi/extension-base": "npm:0.62.28"
     "@pezkuwi/extension-chains": "npm:0.62.28"
@@ -1886,8 +1886,8 @@ __metadata:
     "@pezkuwi/networks": "npm:^14.0.26"
     "@pezkuwi/react-identicon": "npm:^3.17.1"
     "@pezkuwi/react-qr": "npm:^3.17.1"
-    "@pezkuwi/types": "npm:^16.5.37"
-    "@pezkuwi/types-augment": "npm:^16.5.37"
+    "@pezkuwi/types": "npm:^16.5.41"
+    "@pezkuwi/types-augment": "npm:^16.5.41"
     "@pezkuwi/ui-keyring": "npm:^3.17.1"
     "@pezkuwi/ui-settings": "npm:^3.17.1"
     "@pezkuwi/util": "npm:^14.0.26"
@@ -1927,7 +1927,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pezkuwi/extension@workspace:packages/extension"
   dependencies:
-    "@pezkuwi/api": "npm:^16.5.37"
+    "@pezkuwi/api": "npm:^16.5.41"
     "@pezkuwi/dev": "npm:^0.86.3"
     "@pezkuwi/extension-base": "npm:0.62.28"
     "@pezkuwi/extension-inject": "npm:0.62.28"
@@ -2065,42 +2065,42 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pezkuwi/rpc-augment@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/rpc-augment@npm:16.5.37"
+"@pezkuwi/rpc-augment@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/rpc-augment@npm:16.5.41"
   dependencies:
-    "@pezkuwi/rpc-core": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
+    "@pezkuwi/rpc-core": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/1ea70c036fa4332cc1cec91c124fa9bee2f4d671a9515ed7fa5ccadc2f69c0616a0022a41980549a6fcab2381b8af31511ad4afbe6deceea2cb3841a3b977a34
+  checksum: 10/6d495e7fb270d3669e76d832478d8e5e02911bdd1ab8de34751509aa45f14f2d536aa22b22627a6f84a8de7f755e4e882b3793aca23736e756f1bc90d3c43be1
   languageName: node
   linkType: hard
 
-"@pezkuwi/rpc-core@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/rpc-core@npm:16.5.37"
+"@pezkuwi/rpc-core@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/rpc-core@npm:16.5.41"
   dependencies:
     "@pezkuwi/keyring": "npm:14.0.26"
-    "@pezkuwi/rpc-augment": "npm:16.5.37"
-    "@pezkuwi/rpc-provider": "npm:16.5.37"
-    "@pezkuwi/types": "npm:16.5.37"
+    "@pezkuwi/rpc-augment": "npm:16.5.41"
+    "@pezkuwi/rpc-provider": "npm:16.5.41"
+    "@pezkuwi/types": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     rxjs: "npm:^7.8.1"
     tslib: "npm:^2.8.1"
-  checksum: 10/a57a6be6eb476b05f52138b76e0f898e7dbe1f31f03f20c0ddcf7ecc3cd96404305b1b32951b9a0b87a1f18e3096f9ff58757fcaaf8f55038203de34d105075b
+  checksum: 10/dc65ef10601dcd8657ed153d83138bd6efeefdfe73f6ffef6adcc88694fc4209bda91f92ee8751d781d36082761af635df8449e6a731b0ecaaaed82884b24ad6
   languageName: node
   linkType: hard
 
-"@pezkuwi/rpc-provider@npm:16.5.37, @pezkuwi/rpc-provider@npm:^16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/rpc-provider@npm:16.5.37"
+"@pezkuwi/rpc-provider@npm:16.5.41, @pezkuwi/rpc-provider@npm:^16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/rpc-provider@npm:16.5.41"
   dependencies:
     "@bizinikiwi/connect": "npm:2.1.9"
     "@pezkuwi/keyring": "npm:14.0.26"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-support": "npm:16.5.37"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-support": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     "@pezkuwi/util-crypto": "npm:14.0.26"
     "@pezkuwi/x-fetch": "npm:14.0.26"
@@ -2113,7 +2113,7 @@ __metadata:
   dependenciesMeta:
     "@bizinikiwi/connect":
       optional: true
-  checksum: 10/a4d493e28cbfe0788f1de8c6d2befdcd98786f58a9a66f52352531942c607e06580fccea3a21c05fd20fe9cd461814820ef43c335e972a5952e752303b6ddf85
+  checksum: 10/673ccda9f1a004bc848f754b10720dd89133a02a7796cfdeb40945c24f25507b5919995511fd0ac7952f50f6a6f093a96a6d85b77407be25f62dd815c39f3652
   languageName: node
   linkType: hard
 
@@ -2127,83 +2127,83 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pezkuwi/types-augment@npm:16.5.37, @pezkuwi/types-augment@npm:^16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types-augment@npm:16.5.37"
+"@pezkuwi/types-augment@npm:16.5.41, @pezkuwi/types-augment@npm:^16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types-augment@npm:16.5.41"
   dependencies:
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/b0607e9619c6092fb4308221c4859ac1d9f97377adef618025d94de49eb17d7e2e0a2e74f3836c43aa1e263819ce6d459ab4fe99a2c68c0a59075ef4ed438b80
+  checksum: 10/e781ddd72b45c0aee745393e3aee5808dcf061bfcbd480d10f3960c7d806eb6f4e2fe3ccaf06c87bee377545b1dc387b5582eb9dba0537409580268373a7de17
   languageName: node
   linkType: hard
 
-"@pezkuwi/types-codec@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types-codec@npm:16.5.37"
+"@pezkuwi/types-codec@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types-codec@npm:16.5.41"
   dependencies:
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-augment": "npm:16.5.37"
-    "@pezkuwi/types-support": "npm:16.5.37"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-augment": "npm:16.5.41"
+    "@pezkuwi/types-support": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     "@pezkuwi/util-crypto": "npm:14.0.26"
     "@pezkuwi/x-bigint": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/096290029f06ef1b0bb4ccc854a2714a1fcc7fcc465e02c10fcc97c9b77f4a55df576eaa9363dbc2f3c0b938e4d470cc269a956a0269bdbe2957bada4836a5f9
+  checksum: 10/628370353bf7acd2d8fdc7b42aaa5d36a692ecb3ba75c92e45e07cccb1cc6160576f4e0fae28ed472c88a29469e8c7d2ad18239a2e221fdae90dd57ec3f9f1c0
   languageName: node
   linkType: hard
 
-"@pezkuwi/types-create@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types-create@npm:16.5.37"
+"@pezkuwi/types-create@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types-create@npm:16.5.41"
   dependencies:
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/e416172260f3b7ac0c417c6b0dcaa187c7bb9b707be9aca0a6f473d98e848c2237fb5d518e39ec4e892cff2b2ff7b3b16ec01fc53499882680ac5c64250473e4
+  checksum: 10/a2bf3c42b2d1468415da821d084801d01567b13136d60b7525bd324145f048021fe607d140fc62e2f829bcdf374bc2d55b98131c2e2cc0374e20f21954c35148
   languageName: node
   linkType: hard
 
-"@pezkuwi/types-known@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types-known@npm:16.5.37"
+"@pezkuwi/types-known@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types-known@npm:16.5.41"
   dependencies:
     "@pezkuwi/networks": "npm:14.0.26"
-    "@pezkuwi/types": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
-    "@pezkuwi/types-create": "npm:16.5.37"
+    "@pezkuwi/types": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
+    "@pezkuwi/types-create": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/a61cbc8a5fae46d70967378858c2927535c0998187d729e2fd716982dd56d587cbe6be92f3ad00cf6bbcce399931b84dff57d496485187a0e2a13cde469202dd
+  checksum: 10/e3322b7d43c8d4a81d0aabcf19675c8bed58f4ae9ec83a513b0da350b6a13358f5b4e9d92d8c01bb213448fb6079328fb9ea1f44920f0d0ba82d0ba7f8875d6c
   languageName: node
   linkType: hard
 
-"@pezkuwi/types-support@npm:16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types-support@npm:16.5.37"
+"@pezkuwi/types-support@npm:16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types-support@npm:16.5.41"
   dependencies:
     "@pezkuwi/util": "npm:14.0.26"
     tslib: "npm:^2.8.1"
-  checksum: 10/2083417a2a4793451298be3decacb5313e3df28250aae60a92ce9d3a5ff91b38910cbb4a468bd5cc63d7a30f8f14f9bcb2ab80d29cac506713eb47ad76549b92
+  checksum: 10/dee645d2ee507b7c5e9e88dac9cc5b65cfa66b9154dc8cf1feb96d13dadc8c1fd242885b997747104e3696fdc730400a5a2d99370a46dfecb87f6884e707f40a
   languageName: node
   linkType: hard
 
-"@pezkuwi/types@npm:16.5.37, @pezkuwi/types@npm:^16.5.37":
-  version: 16.5.37
-  resolution: "@pezkuwi/types@npm:16.5.37"
+"@pezkuwi/types@npm:16.5.41, @pezkuwi/types@npm:^16.5.41":
+  version: 16.5.41
+  resolution: "@pezkuwi/types@npm:16.5.41"
   dependencies:
     "@pezkuwi/keyring": "npm:14.0.26"
-    "@pezkuwi/types-augment": "npm:16.5.37"
-    "@pezkuwi/types-codec": "npm:16.5.37"
-    "@pezkuwi/types-create": "npm:16.5.37"
-    "@pezkuwi/types-support": "npm:16.5.37"
+    "@pezkuwi/types-augment": "npm:16.5.41"
+    "@pezkuwi/types-codec": "npm:16.5.41"
+    "@pezkuwi/types-create": "npm:16.5.41"
+    "@pezkuwi/types-support": "npm:16.5.41"
     "@pezkuwi/util": "npm:14.0.26"
     "@pezkuwi/util-crypto": "npm:14.0.26"
     rxjs: "npm:^7.8.1"
     tslib: "npm:^2.8.1"
-  checksum: 10/2b8baea3f1eb9f9de424a8ce606239e67cb757cec3b078d89a1ca00b0f9498e24f3e8139f7e8569ad76fe0142238d81a2d156411f9b4d08d456f24bfeccbc816
+  checksum: 10/330e1464e55b64aba362bb7d3f1a3cbdbe1cf5295655d8717042601bd920f46163f833039264647e2d8dc5c4ef5ec604c9f85fba0f98d58440b96762298f8942
   languageName: node
   linkType: hard
 
